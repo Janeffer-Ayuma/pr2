@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Addressing Poverty — Ideas & Solutions</title>
+  <meta name="description" content="Practical, community-focused ideas for preventing and reducing poverty. Includes education, entrepreneurship, policy and community actions." />
+  <style>
+    :root{
+      --glass: rgba(255,255,255,0.08);
+      --accent-1: #ff61ea; /* purple */
+      --accent-2: #2AB7FF; /* blue */
+      --muted: rgba(255,255,255,0.85);
+      --card-bg: rgba(255,255,255,0.06);
+      --max-width: 1100px;
+      --radius: 14px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{
+      background: linear-gradient(135deg,var(--accent-1) 0%, var(--accent-2) 100%);
+      color: #ffe261;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 20px;
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      line-height:1.45;
+    }
+
+    .wrap{
+      width:100%;
+      max-width:var(--max-width);
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border-radius:20px;
+      padding:28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* Navigation Bar */
+nav {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+nav h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffff;
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+
+    header{display:flex;gap:20px;align-items:center;margin-bottom:18px}
+    .logo{
+      width:68px;height:68px;border-radius:12px;background:linear-gradient(135deg,#fff2,#fff0);
+      display:flex;align-items:center;justify-content:center;color:#111;font-weight:700;font-size:22px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:15px}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:22px;
+      margin-top:18px;
+    }
+
+    main{min-height:300px}
+    .card{
+      background:var(--card-bg);
+      padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.04);
+    }
+
+    .ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .idea{
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      padding:14px;border-radius:12px;min-height:120px;display:flex;flex-direction:column;gap:8px
+    }
+    .idea h3{margin:0;font-size:16px}
+    .idea p{margin:0;color:var(--muted);font-size:14px}
+
+    aside .card{position:sticky;top:22px}
+
+    .cta{display:flex;gap:10px;margin-top:14px}
+    .btn{
+      display:inline-block;padding:10px 14px;border-radius:12px;font-weight:600;text-decoration:none;
+      background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white
+    }
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.08)}
+
+    footer{margin-top:18px;color:rgba(255,255,255,0.65);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .grid{grid-template-columns: 1fr;}
+      header{flex-direction:row;align-items:center}
+      .logo{width:56px;height:56px}
+      nav {flex-direction:column;gap:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+
+    <!-- Consistent Navigation -->
+    <nav>
+      <h1>Poverty in Kenya</h1>
+      <ul>
+        <li><a href="index.html#challenges">Challenges</a></li>
+        <li><a href="index.html#solutions">Solutions</a></li>
+        <li><a href="ideas.html">Ideas</a></li>
+        <li><a href="contact me.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <header>
+      <div class="logo">PK</div>
+      <div>
+        <h1>Ideas to Address Poverty</h1>
+        <p class="lead">Practical, scalable and community-driven approaches you can include on your project or website.</p>
+      </div>
+    </header>
+
+    <!-- Main Grid -->
+    <div class="grid">
+      <main>
+        <section class="card">
+          <h2 style="margin-top:0;">Overview</h2>
+          <p style="color:var(--muted)">Poverty is multi-dimensional — income, education, health, access to services and social exclusion all play a role. The ideas below are grouped by theme and include concrete actions, stakeholders and quick tips for implementation.</p>
+
+          <h2 style="margin-top:18px">Quick Navigation</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px">
+            <a class="btn" href="#education">Education</a>
+            <a class="btn" href="#income">Income & Jobs</a>
+            <a class="btn" href="#health">Health & Nutrition</a>
+            <a class="btn ghost" href="#finance">Finance</a>
+          </div>
+
+          <!-- Education Section -->
+          <h2 id="education" style="margin-top:18px">Education & Skills</h2>
+          <div class="ideas">
+            <article class="idea">
+              <h3>Early childhood programs</h3>
+              <p>Invest in nutrition and pre-school to improve long-term learning outcomes. Partner with local clinics and schools for low-cost rollouts.</p>
+            </article>
+            <article class="idea">
+              <h3>Vocational & digital skills</h3>
+              <p>Short courses (3–6 months) for in-demand trades, plus basic digital literacy classes to open remote work opportunities.</p>
+            </article>
+            <article class="idea">
+              <h3>Scholarship & mentorship networks</h3>
+              <p>Local businesses sponsor scholarships; alumni mentor beneficiaries to increase retention and employment.</p>
+            </article>
+            <article class="idea">
+              <h3>Community learning hubs</h3>
+              <p>Use existing spaces (church halls, libraries) after hours to run classes and youth clubs at very low cost.</p>
+            </article>
+          </div>
+
+          <!-- Jobs Section -->
+          <h2 id="income" style="margin-top:18px">Income, Jobs & Entrepreneurship</h2>
+          <div class="ideas">
+            <article class="idea">
+              <h3>Microenterprise support</h3>
+              <p>Combine small grants with business training and market linkages — grants alone underperform without mentorship.</p>
+            </article>
+            <article class="idea">
+              <h3>Cooperatives & collective marketing</h3>
+              <p>Farmers and artisans join cooperatives to access bulk-buying, better prices and shared logistics.</p>
+            </article>
+            <article class="idea">
+              <h3>Local procurement targets</h3>
+              <p>Encourage municipalities and NGOs to set local procurement quotas for small businesses in poor areas.</p>
+            </article>
+            <article class="idea">
+              <h3>Work placement & apprenticeship schemes</h3>
+              <p>Subsidized apprenticeships with private sector partners reduce hiring risk and build employer ties.</p>
+            </article>
+          </div>
+
+          <!-- Finance Section -->
+          <h2 id="finance" style="margin-top:18px">Financial Inclusion</h2>
+          <div class="ideas">
+            <article class="idea">
+              <h3>Mobile savings & microcredit</h3>
+              <p>Low-cost digital savings accounts and transparent microloans help households manage shocks and invest in business.</p>
+            </article>
+            <article class="idea">
+              <h3>Conditional cash transfers</h3>
+              <p>Time-limited transfers tied to school attendance or health checks can improve human capital and reduce poverty traps.</p>
+            </article>
+            <article class="idea">
+              <h3>Village savings groups</h3>
+              <p>Community-managed savings groups provide social collateral and low-barrier lending.</p>
+            </article>
+          </div>
+
+          <!-- Health Section -->
+          <h2 id="health" style="margin-top:18px">Health, Nutrition & Social Services</h2>
+          <div class="ideas">
+            <article class="idea">
+              <h3>Community health workers</h3>
+              <p>Train local health workers for primary care outreach, maternal support and referrals.</p>
+            </article>
+            <article class="idea">
+              <h3>School feeding programs</h3>
+              <p>Improve attendance and nutrition by sourcing meals from local farmers.</p>
+            </article>
+            <article class="idea">
+              <h3>Sanitation & clean water</h3>
+              <p>Small infrastructure projects with community maintenance deliver outsized health gains.</p>
+            </article>
+          </div>
+
+          <!-- Policy Section -->
+          <h2 style="margin-top:18px">Policy & Systems</h2>
+          <div class="ideas">
+            <article class="idea">
+              <h3>Progressive local policies</h3>
+              <p>Adopt progressive property taxes, fee waivers for poor households, and targeted subsidies.</p>
+            </article>
+            <article class="idea">
+              <h3>Data-driven targeting</h3>
+              <p>Use simple household registries and community validation to target services effectively.</p>
+            </article>
+            <article class="idea">
+              <h3>Public–private partnerships</h3>
+              <p>Leverage private capital for infrastructure and workforce programs with accountability safeguards.</p>
+            </article>
+          </div>
+
+          <!-- Impact -->
+          <h2 style="margin-top:18px">Measuring Impact</h2>
+          <p style="color:var(--muted)">Track indicators like household income, school attendance, job creation, health visits, and satisfaction. Use baseline and follow-up surveys.</p>
+        </section>
+
+        <footer>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+            <small>Built for community projects • Use this page freely and adapt for your project</small>
+            <div style="display:flex;gap:8px">
+              <a class="btn ghost" href="#print" onclick="window.print();return false">Print</a>
+              <a class="btn" href="#share" onclick="alert('Copy the page URL or save the file to share with others.');return false">Share</a>
+            </div>
+          </div>
+        </footer>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Get involved</h3>
+          <p style="color:var(--muted)">Ways visitors can help right now</p>
+          <ul style="color:var(--muted);padding-left:18px">
+            <li>Volunteer time for training programs</li>
+            <li>Sponsor a scholarship or apprenticeship</li>
+            <li>Donate tools or seeds to microentrepreneurs</li>
+            <li>Join local savings groups</li>
+          </ul>
+          <div class="cta">
+            <a class="btn" href="contant me.html">Contact</a>
+            <a class="btn ghost" href="#resources">Resources</a>
+          </div>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <div class="card">
+          >
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Smooth Scrolling -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const target = document.querySelector(a.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+      });
+    });
+  </script>
+</body>
+</html>
